@@ -1,0 +1,42 @@
+# Local environment settings and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+/credentials.local.*
+/secrets.local.*
+/config.local.*
+/config/*.local.*
+
+# Local runtime state and diagnostics
+/.jarvis-data/
+/runtime-data/
+/logs/
+/memory-data/
+*.log
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+/backups/
+/dumps/
+*.bak
+*.dmp
+
+# Temporary files, caches, downloaded models, and build outputs
+*.tmp
+*.swp
+*~
+/.tmp/
+/.cache/
+/model-cache/
+*.gguf
+*.safetensors
+/build/
+/dist/
+/.venv/
+/node_modules/
